@@ -1,0 +1,442 @@
+/* General App Styles */
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 50px 0;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 1rem;
+  font-weight: 300;
+  margin-top: 5px;
+  margin-bottom: 30px;
+  color: #aaa;
+}
+
+/* Upload Form */
+.upload-form {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.upload-form input[type="file"] {
+  font-size: 0.8em;
+}
+
+.upload-form button {
+  font-size: 0.8em;
+  padding: 10px 15px;
+  background-color: #61dafb;
+  border: none;
+  border-radius: 5px;
+  color: #282c34;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.upload-form button:hover {
+  background-color: #ffffff;
+}
+
+.upload-form button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+/* Error Box */
+.error-box {
+  background-color: #ffcdd2;
+  color: #b71c1c;
+  padding: 15px 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+  max-width: 800px;
+  font-size: 0.9em;
+}
+
+/* --- Main Report Card --- */
+.results-container {
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; /* Adds space between cards */
+}
+
+.report-card {
+  background-color: #3a3f4a;
+  border-radius: 8px;
+  padding: 25px;
+  width: 90%;
+  max-width: 800px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-size: 1rem;
+  border-top: 5px solid #61dafb; /* Header border */
+}
+
+.report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.report-section {
+  margin-top: 20px;
+}
+
+.report-section h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+  color: #61dafb;
+}
+
+.report-section p {
+  margin: 5px 0;
+  color: #ddd;
+}
+
+.reasoning {
+  font-style: italic;
+  color: #ccc !important;
+  background-color: #2e333d;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+/* Classification Badges */
+.classification-badge {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+/* Badge Colors */
+.classification-badge.Public { background-color: #4CAF50; color: white; }
+.classification-badge.Confidential { background-color: #FFC107; color: #282c34; }
+.classification-badge.Highly-Sensitive { background-color: #f44336; color: white; }
+.classification-badge.Unsafe { background-color: #f44336; color: white; }
+.classification-badge.Needs-Review { background-color: #9E9E9E; color: #282c34; }
+
+/* Consensus Badge */
+.consensus-badge {
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+.consensus-badge.consensus-yes { background-color: #4CAF50; color: white; }
+.consensus-badge.consensus-no { background-color: #f44336; color: white; }
+
+
+.evidence-box {
+  margin-top: 10px;
+  font-size: 0.9em;
+}
+
+.evidence-box blockquote,
+.evidence-box pre {
+  margin: 0;
+  padding: 10px;
+  background-color: #282c34;
+  border-left: 3px solid #61dafb;
+  color: #ddd;
+  font-style: italic;
+  font-family: monospace;
+  white-space: pre-wrap; /* This makes the JSON wrap nicely */
+}
+
+/* --- NEW: Tree Log Card --- */
+.tree-log-card {
+  background-color: #3a3f4a;
+  border-radius: 8px;
+  padding: 25px;
+  width: 90%;
+  max-width: 800px;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.tree-log-card h3 {
+  margin: 0 0 15px 0;
+  font-size: 1.2rem;
+  color: #61dafb;
+  border-bottom: 1px solid #555;
+  padding-bottom: 10px;
+}
+
+.log-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.log-item {
+  background-color: #2e333d;
+  border-radius: 5px;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+
+.log-step-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1em;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.log-step-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-left: 2px solid #61dafb;
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+
+.model-result {
+  font-family: monospace;
+  font-size: 0.9em;
+  color: #ccc;
+}
+
+.log-step-final {
+  font-weight: bold;
+  color: #61dafb;
+}
+
+/* --- HITL & Feedback Styles (Same as before) --- */
+.hitl-section {
+  background-color: #3a3f4a;
+  border-radius: 8px;
+  padding: 25px;
+  width: 90%;
+  max-width: 800px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border: 2px dashed #61dafb;
+}
+
+.hitl-section h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+  color: #61dafb;
+}
+
+.hitl-section p {
+  margin: 0 0 20px 0;
+  color: #ddd;
+}
+
+.hitl-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.hitl-buttons button {
+  font-size: 1rem;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-grow: 1;
+}
+
+.hitl-approve {
+  background-color: #4CAF50;
+  color: white;
+}
+.hitl-approve:hover {
+  background-color: #5cb85c;
+}
+
+.hitl-reject {
+  background-color: #f44336;
+  color: white;
+}
+.hitl-reject:hover {
+  background-color: #d9534f;
+}
+
+.hitl-status-approved {
+  font-size: 1.1rem;
+  color: #4CAF50;
+  font-weight: bold;
+  text-align: center;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-form select,
+.feedback-form textarea {
+  font-size: 1rem;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #2e333d;
+  color: white;
+}
+
+.feedback-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.feedback-form button {
+  font-size: 1rem;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #61dafb;
+  color: #282c34;
+}
+
+.feedback-form button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+/* Loading Spinner */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-spinner {
+  border: 8px solid #f3f3ff;
+  border-top: 8px solid #61dafb;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin-top: 30px;
+}
+
+/* --- NEW: Prompt Edit Modal --- */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #3a3f4a;
+  padding: 30px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-top: 5px solid #61dafb;
+}
+
+.modal-content h3 {
+  margin: 0;
+  color: #61dafb;
+}
+
+.modal-content p {
+  margin: 0;
+  color: #ddd;
+  font-size: 1rem;
+}
+
+.prompt-editor {
+  width: 100%;
+  min-height: 200px;
+  font-size: 0.9rem;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #2e333d;
+  color: white;
+  font-family: monospace;
+  resize: vertical;
+  box-sizing: border-box; /* Important */
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-actions button {
+  font-size: 0.9rem;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal-actions .rerun-button {
+  background-color: #61dafb;
+  color: #282c34;
+}
+
+/* Make the consensus badge a button */
+.consensus-badge {
+  cursor: pointer;
+  border: none;
+}
+.consensus-badge:hover {
+  opacity: 0.8;
+}
+
+.safety-badge {
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 5px 12px; /* A bit smaller */
+  border-radius: 5px;
+  border: 2px solid;
+  margin-left: 10px; /* Add space */
+}
+
+.safety-badge.safe {
+  color: #4CAF50;
+  border-color: #4CAF50;
+}
+
+.safety-badge.unsafe {
+  background-color: #f44336;
+  border-color: #f44336;
+  color: white;
+}
